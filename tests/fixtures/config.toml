@@ -1,0 +1,8 @@
+[common]
+project_name = "My App"
+environment = "local"
+
+[postgres]
+host = "db.example.com"
+port = 5432
+db = "mydb"
